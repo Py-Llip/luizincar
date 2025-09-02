@@ -1,0 +1,545 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Turret+Road:wght@200;300;400;500;700;800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap');
+
+:root{
+    --font0: 'Space Grotesk','Courier New', Courier, monospace;
+    --font1: 'Turret Road', 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    --font2: 'Zen Dots', 'Courier New', Courier, monospace;
+    --cor0: #D50E35;
+    --cor1: #AF0C2C;
+    --cor2: #880821;
+    --cor3: #24202180;
+    --cor4: #D7D7D7;
+    --cor5: #e8ecef;
+    --cor6: #f8f8f8;
+    --cor7: #0D1321;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    font-family: var(--font0);
+    color: var(--cor);
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: var(--cor6);
+}
+
+header{
+    position: fixed;
+    top: 0;
+    z-index: 10;
+    overflow: visible;
+    height: 23.5vh;
+    width: 100vw;
+    background-color: var(--cor6);
+    clip-path: polygon(100% 0, 100% 70%, 0 100%, 0% 0%);
+}
+
+h2{
+    font-family: var(--font2);
+    color: var(--cor5);
+    font-size: 2em;
+}
+
+h3{
+    font-size: 5em;
+    color: var(--cor7)
+}
+
+h4{
+    font-weight: 300;
+    font-family: var(--font1);
+    font-size: 3em;
+    text-decoration: underline;
+}
+
+button{
+    /*all: unset;*/
+    /*display: inline-block;*/
+}
+
+.borda{
+    height: 2px;
+    background-color: var(--cor0);
+    margin: 0 10%;
+    -webkit-mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+    mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+}
+
+header h1, header h2{
+    position: absolute;
+    left: 20px;
+    color: var(--cor0);
+}
+
+header h1{
+    top: 12%;
+    font-family: var(--font1);
+    font-size: 4em;
+}
+
+header h2{
+    font-family: var(--font0);
+    top: 60%;
+    font-size: 1.2em;
+    font-weight: 100;
+    letter-spacing: 1.24em;
+}
+
+nav{
+    position: fixed;
+    left: 80%;
+    top: 6%;
+    z-index: 10;
+    width: 20%;
+    
+}
+
+nav .material-symbols-outlined{
+    display: inline-block;
+    position: absolute;
+    font-size: 2em;
+    color: var(--cor0);
+    cursor: pointer;
+}
+
+nav #menu{
+    position: relative;
+    opacity: 0;
+    max-height: 0;
+    visibility: hidden;
+    background-image: linear-gradient(135deg, #ff2853cb, var(--cor0));
+    list-style-type: none;
+    line-height: 10vh;
+    padding-left: 20px;
+    margin-left: 2em;
+    margin-top: 2em;
+    border-radius: 0 10px;
+    box-shadow: -5px 2px 10px rgba(0, 0, 0, 0.3);
+    z-index: 1;
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.5s ease, visibility 0.5s ease;
+    width: 80%;
+}
+
+nav .material-symbols-outlined:hover + #menu, #menu:hover{
+    opacity: 1;
+    visibility: visible;
+    max-height: 66vh;
+}
+
+nav .material-symbols-outlined:hover, nav{
+    height: calc(66vh + 40px);
+}
+
+nav #menu a{
+    color: white;
+    text-decoration: none;
+}
+
+main{
+    position: relative;
+    background-color: var(--cor6);
+    margin-top: calc(23.5vh * (70 / 100));
+}
+
+#img1{
+    position: relative;
+    background-image: url(imgs/carro_ferrari_4.jpg);
+    height: 75vh;
+    background-size: contain;
+    background-position: center 50%;
+}
+
+.decorador{
+    background-color: var(--cor3);
+}
+
+#d0{
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    left: 50%;
+    top: 0;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 20% 100%);
+}
+
+#d0 h2{
+    margin-left: 17%;
+    margin-top: 10%;
+    font-family: var(--font2);
+    color: var(--cor5);
+    font-size: 2em;
+    /*text-transform: uppercase;*/
+}
+
+#d0 p{
+    margin-top: 15%;
+    margin-left: 18%;
+    margin-right: 2%;
+    font-size: 1.1em;
+    color: var(--cor5);
+}
+
+p strong{
+    color: var(--cor1);
+    font-size: 1.2em;
+}
+
+div#dd0{
+    background-color: var(--cor6);
+    height: 150px;
+    margin-top: -75px;
+    margin-bottom: -1px;
+    clip-path: polygon(100% 50%, 100% 100%, 0% 100%, 0% 0%);
+}
+
+#dd0 data{
+    display: inline-block;
+    margin-top: calc(75px - 1em);
+    color: var(--cor7);
+    margin-left: 100px;
+    line-height: 20px;
+}
+
+data strong{
+    font-size: 3em;
+    color: var(--cor1)
+}
+
+#dd0 data > p{
+    font-family: var(--font1);
+    text-align: end;
+    font-size: 1.2em;
+    color: var(--cor7)
+    
+}
+
+section#s1{
+    position: relative;
+    height: 100vh;
+    background-color: var(--cor6);
+    z-index: 1;
+    padding-top: 5%;
+    /*overflow-x: hidden;*/
+}
+
+#d1{
+    position: absolute;
+    height: calc(100% + 200px);
+    width: 30%;
+    clip-path: polygon(0 0, 70% 70%, 0% 100%);
+    transform: translateY(calc(-200px - 7.5%));
+    background-color: var(--cor2);
+
+}
+
+#d2{
+    position: absolute;
+    height: calc(100% + 200px);
+    width: 30%;
+    clip-path: polygon(0 0, 30% 70%, 0% 100%);
+    transform: translateY(calc(-200px - 7.5%));
+    background-color: var(--cor7);
+    z-index: 1;
+}
+
+#s1 > h2{
+    text-align: center;
+    color: var(--cor7);
+}
+
+#s1 > p{
+    padding: 0 400px;
+    text-align: center;
+    margin-top: 3em;
+    color: var(--cor7);
+    font-weight: 100;
+}
+
+#s1 > p strong{
+    font-size: 1em;
+}
+
+#s1 img{
+    position: relative;
+    width: 500px;
+    
+}
+
+#s1 .carros{
+    position: absolute;
+    top: -3vh;
+    width: 35%;
+    transform: scaleX(-1);
+    z-index: 0;
+    overflow: hidden;
+
+}
+
+#s1 article{
+    padding-left: 30%;
+    margin-top: 15px;
+
+}
+
+#s1 article > h4{
+    color: var(--cor0);
+    margin-left: 2.5em;
+    transform: translateY(-1em);
+    margin-bottom: 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: var(--font0);
+}
+
+h4 + hr{
+    transform: translateY(-60px);
+    margin-left: 50px;
+    border: 0;
+    border-top: var(--cor7) solid 1px;
+    mask-image: linear-gradient(to right, transparent, black 80%);
+    width: 70%;
+}
+
+#s1 #painel{
+    position: absolute;
+    top: 40%;
+    margin-left: 61%;
+    mask-image: radial-gradient(circle, white 45%, transparent 55%);
+    -webkit-mask-image: radial-gradient(circle, white 45%, transparent 55%);
+}
+
+.decorador#d3{
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    margin-top: -65px;
+    clip-path: polygon(100% 0, 100% 100%, 0 100%, 0% 65px);
+    z-index: 1;
+}
+
+#d3 img{
+    position: absolute;
+    width: 100%;
+    transform: translateY(-200px);
+    
+}
+
+#d3 #d4{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(to right, #d50e368a 50%, #880822b7);
+}
+
+#s2{
+    position: relative;
+    overflow: hidden;
+    clip-path: polygon(100% 0, 100% 100%, 0 100%, 0% 65px);
+    margin-top: -65px;
+    z-index: 1;
+}
+
+#s2 h2{
+    color: var(--cor1);
+    text-align: left;
+    padding-left: 5%;
+    padding-top: 10%;
+}
+
+#s2 h3{
+    font-size: 1.2em;
+    padding-left: 5%;
+    padding-top: 1%;
+    font-weight: 600;
+}
+
+#s2 p{
+    padding-right: 60%;
+    padding-left: 5%;
+    text-align: left;
+    margin-top: 1%;
+}
+
+.decorador#d5{
+    position: relative;
+    background-color: var(--cor6);
+    height: 70vh;
+    width: 100%;
+    
+}
+
+#s2 > img{
+    position: absolute;
+    top: -122px;
+    left: calc(100% - 600px);
+    width: 650px;
+    z-index: 1;
+    transform: rotate(-95deg);
+}
+
+.decorador#d6{
+    position: relative;
+    height: 35vh;
+    width: 100%;
+    background-color: var(--cor7);
+    margin-top: -14vh;
+    clip-path: polygon(100% 0%, 100% 100%, 0 80%, 0% 20%);
+}
+
+#d6 > h2{
+    padding-left: 10px;
+    position: absolute;
+    top: calc(-14vh + 20%);
+    font-family: var(--font0);
+    color: var(--cor6);
+    font-style: italic;
+    font-size: 2em;         
+    letter-spacing: 0.2em;
+    text-shadow:0 0 10px white,
+                0 0 20px white;
+    
+}
+
+#d6 .borda{
+    position: absolute;
+    top: 100px;
+}
+
+section#s3{
+    position: relative;
+    height: 120vh;
+    z-index: 0;
+    padding-top: 50px;
+}
+
+#s3 h2{
+    font-size: 4em;
+    text-indent: 0.5em;
+    color: var(--cor2);
+}
+
+#s3 .movel-venda{
+    position: relative;
+    display: inline-block;
+    margin: 10% 5% 5% 5%;
+
+}
+
+#s3 img{
+    position: absolute;
+    width: 300px;
+    z-index: -1;
+    border-top-right-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    border: 2px solid var(--cor0);
+}
+
+.movel-venda .info{
+    margin-top: 66px;
+    margin-left: 2px;
+    background-color: var(--cor3);
+    color: var(--cor6);
+    width: 290px;
+    height: 110px;
+    padding-left: 10px;
+}
+
+#s3 h3{
+    position: relative;
+    font-size: 2em;
+    color: var(--cor0)
+}
+
+#s3 button{
+    background-color: var(--cor7);
+    width: calc(100% + 2px);
+    height: 80px;
+    text-align: center;
+    cursor: pointer;
+    border-bottom-left-radius: 20px;
+    border: none;
+    font-size: 1em;
+    color: white;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 0 10px var(--cor0), 0 0 5px var(--cor0);
+    text-transform: uppercase;
+    font-family: var(--font2);
+    text-shadow: 2px 0px var(--cor0);
+
+}
+
+#s3 button:hover{
+    background-color: var(--cor0);
+}
+
+#s3 .material-symbols-outlined{
+    position: absolute;
+    top: 95vh;
+    left: 45%;
+    font-size: 8em;
+    color: var(--cor2);
+    transition: padding-top 0.4s ease, text-shadow 1s ease, color 0.3s ease;
+    cursor: pointer;
+}
+
+#s3 .material-symbols-outlined:hover{
+    padding-top: 25px;
+    text-shadow: 0 0 10px var(--cor0)/*, 0 0 40px var(--cor0), 0 0 60px var(--cor0), 0 0 60px var(--cor0)*/;
+    color: var(--cor0);
+}
+
+footer{
+    position: relative;
+    background-color: var(--cor7);
+    height: 200px;
+    color: var(--cor6)
+}
+
+footer > #termos{
+    position: absolute;
+    bottom: 0;
+    right: 50%;
+    transform: translateX(50%);
+    transform-origin: center;
+    font-size: 1.3em;
+}
+
+p#motivacao{
+    position: absolute;
+    right: 58%;
+    top: 3em;
+    width: 100%;
+    transform: translateX(50%);
+    text-align: center;
+}
+
+p#infoempresa{
+    position: absolute;
+    bottom: 30%;
+    left: 1em;
+}
+
+footer strong{
+    color: var(--cor6)
+}
+
+footer h3{
+    position: absolute;
+    padding: 0;
+    color: var(--cor0);
+    font-size: 2em;
+    top: 0;
+    transform: translateX(50%);
+    right: 50%;
+}
